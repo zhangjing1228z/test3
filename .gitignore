@@ -1,0 +1,36 @@
+```
+# Compiled Java files
+*.class
+
+# Dependencies
+lib/
+libs/
+jars/
+
+# Build artifacts
+build/
+target/
+out/
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Temp files
+*.tmp
+*.temp
+*~
+.DS_Store
+Thumbs.db
+```
